@@ -1,5 +1,7 @@
 # FUNCIONABILIDADE DO PROJETO
 
+Como o projeto foi feita apenas o back-end, para testar suas funcionabilidade foi usado o Postman. O projeto apresenta as seguintes funções:
+
 
 ### [Receitas](https://github.com/Jbisatto/Cursos-Java/wiki/Receitas)
 
