@@ -1,3 +1,6 @@
+# FUNCIONABILIDADE DO PROJETO
+
+
 ### [Receitas](https://github.com/Jbisatto/Cursos-Java/wiki/Receitas)
 
 *  Cadastrar receitas
