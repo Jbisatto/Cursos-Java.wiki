@@ -12,7 +12,7 @@
 
 *  Listar total de receitas
 
-### Despesas
+### [Despesas](https://github.com/Jbisatto/Cursos-Java/wiki/Despesas)
 
 * Cadastrar despesas
 
